@@ -1,8 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T00:01:04.324822+00:00",
-  "total_comments": 47,
+  "updated_at": "2026-11-29T00:00:53.435984+00:00",
+  "total_comments": 48,
   "series": {
+    "el_lun_tico_yerno_del_gran_duque_del_norte": [
+      {
+        "id": "dedc605d-19f6-4e81-8ac3-1675fe5ac6e6",
+        "user_name": "admin",
+        "text": "pues parece prometedora",
+        "created_at": 1795834294086
+      }
+    ],
     "me_convert_en_un_genio_de_las_ventas": [
       {
         "id": "ceefd844-619e-4881-9739-736842492a85",
