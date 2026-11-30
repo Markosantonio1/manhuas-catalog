@@ -1,4 +1,33 @@
 {
-  "updated_at": "2026-11-30T03:52:09.130731+00:00",
-  "series": []
+  "updated_at": "2026-11-30T04:22:21.218820+00:00",
+  "series": [
+    {
+      "id": "6406da80-c600-4ed1-8621-54c582f797aa",
+      "title": "Obra de usuario",
+      "author": "db2b92ab",
+      "genres": [
+        "manhuas",
+        "mermelada",
+        "aguacate"
+      ],
+      "synopsis": "Autor: #db2b92ab\nSerie: 6406da80-c600-4ed1-8621-54c582f797aa\nCapítulo: Capítulo 1\nVersión: 1",
+      "version": 0,
+      "cover": {
+        "message_id": 2,
+        "date": "2026-11-30T04:02:32+00:00"
+      },
+      "chapters": [
+        {
+          "id": "6406da80-c600-4ed1-8621-54c582f797aa_3",
+          "title": "Capítulo 1",
+          "message_id": 3,
+          "version": 0,
+          "pdf_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_3.pdf",
+          "date": "2026-11-30T04:02:58+00:00"
+        }
+      ],
+      "updated_at": "2026-11-30T04:22:10.921714+00:00",
+      "cover_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_cover.jpg"
+    }
+  ]
 }
