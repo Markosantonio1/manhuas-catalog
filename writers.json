@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-01T23:18:33.042655+00:00",
+  "updated_at": "2026-12-01T23:23:40.953071+00:00",
   "series": [
     {
       "id": "6406da80-c600-4ed1-8621-54c582f797aa",
-      "title": "Obra de usuario",
+      "title": "boniato",
       "author": "db2b92ab",
       "genres": [
         "manhuas",
         "mermelada",
         "aguacate"
       ],
-      "synopsis": "Autor: #db2b92ab\nSerie: 6406da80-c600-4ed1-8621-54c582f797aa\nCapítulo: Capítulo 2\nVersión: 2",
+      "synopsis": "Título: boniato\nun boniato",
       "version": 0,
       "cover": {
         "message_id": 2,
@@ -34,7 +34,7 @@
           "date": "2026-12-01T23:09:42+00:00"
         }
       ],
-      "updated_at": "2026-12-01T23:18:17.185538+00:00",
+      "updated_at": "2026-12-01T23:23:22.679251+00:00",
       "cover_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_cover.jpg"
     }
   ]
