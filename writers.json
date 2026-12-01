@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:08:27.967338+00:00",
+  "updated_at": "2026-12-01T23:13:29.171271+00:00",
   "series": [
     {
       "id": "6406da80-c600-4ed1-8621-54c582f797aa",
@@ -10,7 +10,7 @@
         "mermelada",
         "aguacate"
       ],
-      "synopsis": "Autor: #db2b92ab\nSerie: 6406da80-c600-4ed1-8621-54c582f797aa\nCapítulo: Capítulo 1\nVersión: 1",
+      "synopsis": "Autor: #db2b92ab\nSerie: 6406da80-c600-4ed1-8621-54c582f797aa\nCapítulo: Capítulo 2\nVersión: 2",
       "version": 0,
       "cover": {
         "message_id": 2,
@@ -18,15 +18,23 @@
       },
       "chapters": [
         {
-          "id": "6406da80-c600-4ed1-8621-54c582f797aa_3",
+          "id": "6406da80-c600-4ed1-8621-54c582f797aa_4",
           "title": "Capítulo 1",
-          "message_id": 3,
+          "message_id": 4,
           "version": 0,
-          "pdf_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_3.pdf",
-          "date": "2026-11-30T04:02:58+00:00"
+          "pdf_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_4.pdf",
+          "date": "2026-12-01T23:09:41+00:00"
+        },
+        {
+          "id": "6406da80-c600-4ed1-8621-54c582f797aa_5",
+          "title": "Capítulo 2",
+          "message_id": 5,
+          "version": 0,
+          "pdf_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_5.pdf",
+          "date": "2026-12-01T23:09:42+00:00"
         }
       ],
-      "updated_at": "2026-12-01T23:08:16.325742+00:00",
+      "updated_at": "2026-12-01T23:13:16.670951+00:00",
       "cover_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_cover.jpg"
     }
   ]
