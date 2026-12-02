@@ -1,8 +1,36 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T00:00:51.861906+00:00",
-  "total_comments": 48,
+  "updated_at": "2026-12-02T00:01:03.553660+00:00",
+  "total_comments": 50,
   "series": {
+    "el_hijo_menor_del_maestro_de_la_espada": [
+      {
+        "id": "532551c2-ee70-4991-a1f7-4a0148780e35",
+        "user_name": "Lector 57A4",
+        "text": "durísimo mano",
+        "created_at": 1796171205893
+      },
+      {
+        "id": "fbc714e3-b652-4e7e-918a-cca2d5ad8295",
+        "user_name": "☆Miri☆",
+        "text": "Me encanta la adaptación!!, gracias por la traducción 🌼🩷",
+        "created_at": 1795581224149
+      },
+      {
+        "id": "55b00d41-df28-42f7-9780-9486b0da751d",
+        "user_name": "sead mh",
+        "text": "che como nadie escribe aqui xd",
+        "created_at": 1795092191928
+      }
+    ],
+    "el_jugador_que_regreso_10000_anos_despues": [
+      {
+        "id": "59d8241d-d4ab-45e0-abfd-d765c33c698d",
+        "user_name": "admin",
+        "text": "bastante buena",
+        "created_at": 1796095787821
+      }
+    ],
     "el_lun_tico_yerno_del_gran_duque_del_norte": [
       {
         "id": "dedc605d-19f6-4e81-8ac3-1675fe5ac6e6",
@@ -55,20 +83,6 @@
         "user_name": "admin",
         "text": "la idea está bastante buena, hace falta que no se estanque la salida de capitul6",
         "created_at": 1795608232583
-      }
-    ],
-    "el_hijo_menor_del_maestro_de_la_espada": [
-      {
-        "id": "fbc714e3-b652-4e7e-918a-cca2d5ad8295",
-        "user_name": "☆Miri☆",
-        "text": "Me encanta la adaptación!!, gracias por la traducción 🌼🩷",
-        "created_at": 1795581224149
-      },
-      {
-        "id": "55b00d41-df28-42f7-9780-9486b0da751d",
-        "user_name": "sead mh",
-        "text": "che como nadie escribe aqui xd",
-        "created_at": 1795092191928
       }
     ],
     "punto_de_vista_del_lector_omnisciente": [
