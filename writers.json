@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T03:34:53.915853+00:00",
+  "updated_at": "2026-12-02T03:40:15.959548+00:00",
   "series": [
     {
       "id": "6406da80-c600-4ed1-8621-54c582f797aa",
@@ -34,8 +34,45 @@
           "date": "2026-12-01T23:09:42+00:00"
         }
       ],
-      "updated_at": "2026-12-02T03:34:53.874033+00:00",
+      "updated_at": "2026-12-02T03:40:15.798813+00:00",
       "cover_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_cover.jpg"
+    },
+    {
+      "id": "1ed970c0-1315-4be7-ba36-796c515cd52d",
+      "title": "isekai Legión",
+      "author": "3625bcd1",
+      "genres": [
+        "acción",
+        "aventura",
+        "isekai",
+        "reencarnación"
+      ],
+      "synopsis": "Satou es un joven de 16 años , desde pequeño siempre fue un amante del anime, al manga, en fin un otaku de alto nivel amante de los juegos de guerra, una tarde regresaba de la escuela y al llegar en frente de su casa esta explotó dejándolo desorientado,  recordando que su madre y hermana pequeña debían estar en casa corrió a las ruinas en llamas , lamentablemente en su heroico intento cae víctima  del destino. Un nuevo mundo se habré para el.\n\n\nNo te lo pierdas, conquistas sin parar, enemigos impredecibles, alguna que otra escena cliché y un poco de romance sin desviarnos de la acción.",
+      "version": 0,
+      "cover": {
+        "message_id": 6,
+        "date": "2026-12-02T03:37:45+00:00"
+      },
+      "chapters": [
+        {
+          "id": "1ed970c0-1315-4be7-ba36-796c515cd52d_7",
+          "title": "Capítulo 1",
+          "message_id": 7,
+          "version": 0,
+          "pdf_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/1ed970c0-1315-4be7-ba36-796c515cd52d_7.pdf",
+          "date": "2026-12-02T03:37:46+00:00"
+        },
+        {
+          "id": "1ed970c0-1315-4be7-ba36-796c515cd52d_9",
+          "title": "Capítulo 2",
+          "message_id": 9,
+          "version": 0,
+          "pdf_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/1ed970c0-1315-4be7-ba36-796c515cd52d_9.pdf",
+          "date": "2026-12-02T03:37:48+00:00"
+        }
+      ],
+      "updated_at": "2026-12-02T03:40:07.034941+00:00",
+      "cover_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/1ed970c0-1315-4be7-ba36-796c515cd52d_cover.jpg"
     }
   ]
 }
