@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:40:30.079911+00:00",
+  "updated_at": "2026-12-02T04:45:29.893566+00:00",
   "series": [
     {
       "id": "6406da80-c600-4ed1-8621-54c582f797aa",
@@ -34,7 +34,7 @@
           "date": "2026-12-01T23:09:42+00:00"
         }
       ],
-      "updated_at": "2026-12-02T04:40:30.058054+00:00",
+      "updated_at": "2026-12-02T04:45:29.746673+00:00",
       "cover_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_cover.jpg"
     },
     {
@@ -71,7 +71,7 @@
           "date": "2026-12-02T03:37:48+00:00"
         }
       ],
-      "updated_at": "2026-12-02T04:40:30.057115+00:00",
+      "updated_at": "2026-12-02T04:45:29.745850+00:00",
       "cover_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/1ed970c0-1315-4be7-ba36-796c515cd52d_cover.jpg"
     }
   ]
