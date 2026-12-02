@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-12-02T13:35:05.992294+00:00",
+  "updated_at": "2026-12-02T13:40:05.954659+00:00",
   "series": [
-    {
-      "id": "6406da80-c600-4ed1-8621-54c582f797aa",
-      "title": "boniato",
-      "author": "db2b92ab",
-      "genres": [
-        "manhuas",
-        "mermelada",
-        "aguacate"
-      ],
-      "synopsis": "un boniato",
-      "version": 0,
-      "cover": {
-        "message_id": 2,
-        "date": "2026-11-30T04:02:32+00:00"
-      },
-      "chapters": [
-        {
-          "id": "6406da80-c600-4ed1-8621-54c582f797aa_4",
-          "title": "Capítulo 1",
-          "message_id": 4,
-          "version": 0,
-          "pdf_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_4.pdf",
-          "date": "2026-12-01T23:09:41+00:00"
-        },
-        {
-          "id": "6406da80-c600-4ed1-8621-54c582f797aa_5",
-          "title": "Capítulo 2",
-          "message_id": 5,
-          "version": 0,
-          "pdf_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_5.pdf",
-          "date": "2026-12-01T23:09:42+00:00"
-        }
-      ],
-      "updated_at": "2026-12-02T13:35:05.980225+00:00",
-      "cover_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/6406da80-c600-4ed1-8621-54c582f797aa_cover.jpg"
-    },
     {
       "id": "1ed970c0-1315-4be7-ba36-796c515cd52d",
       "title": "isekai Legión",
@@ -71,7 +35,7 @@
           "date": "2026-12-02T03:37:48+00:00"
         }
       ],
-      "updated_at": "2026-12-02T13:35:05.979299+00:00",
+      "updated_at": "2026-12-02T13:40:05.930543+00:00",
       "cover_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/1ed970c0-1315-4be7-ba36-796c515cd52d_cover.jpg"
     }
   ]
