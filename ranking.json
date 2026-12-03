@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T01:19:32.783777+00:00",
+  "updated_at": "2026-12-03T01:24:28.040248+00:00",
   "total_users": 431,
   "ranking": [
     {
@@ -908,115 +908,115 @@
     },
     {
       "rank": 130,
+      "user_hash": "affa747c",
+      "name": "Lector AFFA",
+      "reading_time_seconds": 74178,
+      "reading_time_hours": 20.61
+    },
+    {
+      "rank": 131,
       "user_hash": "060addb8",
       "name": "Lector 060A",
       "reading_time_seconds": 73368,
       "reading_time_hours": 20.38
     },
     {
-      "rank": 131,
+      "rank": 132,
       "user_hash": "e2a4cd2e",
       "name": "Lector E2A4",
       "reading_time_seconds": 71782,
       "reading_time_hours": 19.94
     },
     {
-      "rank": 132,
+      "rank": 133,
       "user_hash": "f84c273b",
       "name": "Lector F84C",
       "reading_time_seconds": 71408,
       "reading_time_hours": 19.84
     },
     {
-      "rank": 133,
+      "rank": 134,
       "user_hash": "10e2a060",
       "name": "Lector 10E2",
       "reading_time_seconds": 68276,
       "reading_time_hours": 18.97
     },
     {
-      "rank": 134,
+      "rank": 135,
       "user_hash": "781fc479",
       "name": "Lector 781F",
       "reading_time_seconds": 68059,
       "reading_time_hours": 18.91
     },
     {
-      "rank": 135,
+      "rank": 136,
       "user_hash": "c2c882cd",
       "name": "Lector C2C8",
       "reading_time_seconds": 67306,
       "reading_time_hours": 18.7
     },
     {
-      "rank": 136,
+      "rank": 137,
       "user_hash": "746e25b2",
       "name": "Lector 746E",
       "reading_time_seconds": 64109,
       "reading_time_hours": 17.81
     },
     {
-      "rank": 137,
+      "rank": 138,
       "user_hash": "63aece88",
       "name": "Zirious",
       "reading_time_seconds": 63746,
       "reading_time_hours": 17.71
     },
     {
-      "rank": 138,
+      "rank": 139,
       "user_hash": "e2d56ba1",
       "name": "Lector E2D5",
       "reading_time_seconds": 62876,
       "reading_time_hours": 17.47
     },
     {
-      "rank": 139,
+      "rank": 140,
       "user_hash": "29ce62d1",
       "name": "sead mh",
       "reading_time_seconds": 60155,
       "reading_time_hours": 16.71
     },
     {
-      "rank": 140,
+      "rank": 141,
       "user_hash": "8c5c63a3",
       "name": "Lector 8C5C",
       "reading_time_seconds": 58905,
       "reading_time_hours": 16.36
     },
     {
-      "rank": 141,
+      "rank": 142,
       "user_hash": "91b58461",
       "name": "Lector 91B5",
       "reading_time_seconds": 58579,
       "reading_time_hours": 16.27
     },
     {
-      "rank": 142,
+      "rank": 143,
       "user_hash": "ab91b50f",
       "name": "Lector AB91",
       "reading_time_seconds": 56779,
       "reading_time_hours": 15.77
     },
     {
-      "rank": 143,
+      "rank": 144,
       "user_hash": "94b853c2",
       "name": "Lector 94B8",
       "reading_time_seconds": 56199,
       "reading_time_hours": 15.61
     },
     {
-      "rank": 144,
+      "rank": 145,
       "user_hash": "400c1674",
       "name": "Lector 400C",
       "reading_time_seconds": 53937,
       "reading_time_hours": 14.98
-    },
-    {
-      "rank": 145,
-      "user_hash": "affa747c",
-      "name": "Lector AFFA",
-      "reading_time_seconds": 52519,
-      "reading_time_hours": 14.59
     },
     {
       "rank": 146,
