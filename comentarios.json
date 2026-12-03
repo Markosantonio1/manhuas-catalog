@@ -1,8 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T00:01:03.553660+00:00",
-  "total_comments": 50,
+  "updated_at": "2026-12-03T00:00:49.433122+00:00",
+  "total_comments": 51,
   "series": {
+    "writer_1ed970c0-1315-4be7-ba36-796c515cd52d": [
+      {
+        "id": "02f80a9a-fd64-4abd-891e-740dfa49a296",
+        "user_name": "admin",
+        "text": "probando 123",
+        "created_at": 1796243310811
+      }
+    ],
     "el_hijo_menor_del_maestro_de_la_espada": [
       {
         "id": "532551c2-ee70-4991-a1f7-4a0148780e35",
