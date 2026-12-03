@@ -1,6 +1,6 @@
 {
-  "version_code": 27,
-  "version_name": "3.7",
-  "apk_url": "https://github.com/Markosantonio1/manhuas-catalog/releases/download/3.7/manhuasgratis3.7.apk",
-  "changelog": "Mejoras en atualización automática de disponibles \n•Retoques visuales.\n• Agregado Boton de pedidos en la seccion disponibles.\n• 🐛 Correcciones internas y mejoras de estabilidad."
+  "version_code": 28,
+  "version_name": "3.8",
+  "apk_url": "https://github.com/Markosantonio1/manhuas-catalog/releases/download/3.8/mahuasgratis.3.8.0.apk",
+  "changelog": "Nueva seccion, conviertete en escritor \n• Mejoras de autodescarga y deteccion de novedades.\n• mas cambios que se me olvidaron.\n• 🐛 Correcciones internas y mejoras de estabilidad."
 }
