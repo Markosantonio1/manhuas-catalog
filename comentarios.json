@@ -1,8 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T01:24:29.987343+00:00",
-  "total_comments": 51,
+  "updated_at": "2026-12-04T03:16:25.382928+00:00",
+  "total_comments": 52,
   "series": {
+    "starting_off_by_surrendering_to_the_demon_lord": [
+      {
+        "id": "b0fbf8d9-ba00-469d-8ae9-14c707523dd3",
+        "user_name": "admin",
+        "text": "no sé yo, no me llama la atención, es una copia mala del mejor ingeniero del mundo",
+        "created_at": 1796302184603
+      }
+    ],
     "writer_1ed970c0-1315-4be7-ba36-796c515cd52d": [
       {
         "id": "02f80a9a-fd64-4abd-891e-740dfa49a296",
