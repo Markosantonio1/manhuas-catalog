@@ -1,8 +1,30 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T03:16:25.382928+00:00",
-  "total_comments": 52,
+  "updated_at": "2026-12-06T12:07:45.317787+00:00",
+  "total_comments": 54,
   "series": {
+    "un_guardia_rebelde_en_una_fantasia_medieval": [
+      {
+        "id": "f10ecb67-011b-491f-beda-7b4faf6faf68",
+        "user_name": "Lector 8DEE",
+        "text": "buenas tardes el capítulo 48 está en inglés y hay globo q no están escritos si pudieran arreglarlo?",
+        "created_at": 1796499039538
+      }
+    ],
+    "gacha_infinito": [
+      {
+        "id": "da9c616a-4238-4e76-9615-6b7bff97e901",
+        "user_name": "UNKNOW",
+        "text": "me encanta este manhua , su trama te atrapa demasiado, no puedo dejar de leerlo.",
+        "created_at": 1796422689492
+      },
+      {
+        "id": "f24b12ef-4e80-4630-aab7-b9d309d0bf68",
+        "user_name": "mika",
+        "text": "No se si sirva de apoyo un montón de palabras pero ÁNIMO con el manhua esta muy bueno, es entretenido y con cada capítulo que leía, no perdía el deseo de continuar leyendo. En serio está muy bueno",
+        "created_at": 1794615599956
+      }
+    ],
     "starting_off_by_surrendering_to_the_demon_lord": [
       {
         "id": "b0fbf8d9-ba00-469d-8ae9-14c707523dd3",
@@ -271,14 +293,6 @@
         "user_name": "Lector 1FB0",
         "text": "Lo mejor que he leído, es tan atrapante la trama y sus personajes✨muchas gracias por subirlo ❤️",
         "created_at": 1794650157804
-      }
-    ],
-    "gacha_infinito": [
-      {
-        "id": "f24b12ef-4e80-4630-aab7-b9d309d0bf68",
-        "user_name": "mika",
-        "text": "No se si sirva de apoyo un montón de palabras pero ÁNIMO con el manhua esta muy bueno, es entretenido y con cada capítulo que leía, no perdía el deseo de continuar leyendo. En serio está muy bueno",
-        "created_at": 1794615599956
       }
     ],
     "campo_de_batalla_superhumano": [
