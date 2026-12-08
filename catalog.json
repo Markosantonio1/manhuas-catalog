@@ -1,7 +1,7 @@
 {
   "version": 334,
   "sha256": "d6d1980fae5169886e8d70b4e429119a31ddd0a1425f37abdcbbb887097b194c",
-  "updated_at": "2026-12-08T13:09:49.618140+00:00",
+  "updated_at": "2026-12-08T13:27:09.754492+00:00",
   "synopsis_version": "45be22da5d69835a",
   "series": [
     {
@@ -52700,7 +52700,7 @@
       "hashtag": "#Blink_Master_Of_The_Magic_Academy",
       "id": "blink_master_of_the_magic_academy",
       "latest_chapter": 105,
-      "library_count": 32,
+      "library_count": 33,
       "name": "Blink Master Of The Magic Academy",
       "package_count": 22,
       "packages": [
@@ -193242,7 +193242,7 @@
       "hashtag": "#Haciendome_Rico_con_la_Caza_Automática",
       "id": "haciendome_rico_con_la_caza_automatica",
       "latest_chapter": 32,
-      "library_count": 32,
+      "library_count": 33,
       "name": "Haciendome Rico con la Caza Automática",
       "package_count": 13,
       "packages": [
@@ -346959,7 +346959,7 @@
       "hashtag": "#Reajuste_De_Mazmorra",
       "id": "reajuste_de_mazmorra",
       "latest_chapter": 266.0,
-      "library_count": 10,
+      "library_count": 11,
       "name": "Reajuste De Mazmorra",
       "package_count": 27,
       "packages": [
