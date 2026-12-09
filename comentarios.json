@@ -1,8 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T00:00:34.780339+00:00",
-  "total_comments": 54,
+  "updated_at": "2026-12-09T14:51:17.645116+00:00",
+  "total_comments": 55,
   "series": {
+    "versatile_mage": [
+      {
+        "id": "6a17a810-8c01-4cc8-8ec3-10eec407ee9e",
+        "user_name": "admin",
+        "text": "casi un clásico, tiene dongua",
+        "created_at": 1796688577154
+      }
+    ],
     "un_guardia_rebelde_en_una_fantasia_medieval": [
       {
         "id": "f10ecb67-011b-491f-beda-7b4faf6faf68",
