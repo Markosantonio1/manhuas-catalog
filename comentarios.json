@@ -1,8 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T16:41:38.718170+00:00",
-  "total_comments": 57,
+  "updated_at": "2026-12-12T18:05:43.638054+00:00",
+  "total_comments": 58,
   "series": {
+    "player": [
+      {
+        "id": "8de368fa-e8b3-4564-b600-7884543f0777",
+        "user_name": "Loki970",
+        "text": "Joder q buena serie",
+        "created_at": 1797025573133
+      }
+    ],
     "el_gran_demonio_celestial_soberano": [
       {
         "id": "f544dfb9-04bc-4fdf-8d12-d903bab859f7",
