@@ -1,8 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T05:37:45.729017+00:00",
-  "total_comments": 58,
+  "updated_at": "2026-12-14T16:35:23.868909+00:00",
+  "total_comments": 62,
   "series": {
+    "la_oracion_de_los_profanos_adult": [
+      {
+        "id": "0045ebee-6550-4c8e-b5a1-79eaebe27f9c",
+        "user_name": "UNKNOW",
+        "text": "interesante y entretenida, recomendada 100% para matar el tiempo. muchas gracias ☺️",
+        "created_at": 1797234617201
+      }
+    ],
+    "al_final_del_jardin_oculto_adult": [
+      {
+        "id": "833e9085-809e-4e18-9bcb-611590f38461",
+        "user_name": "UNKNOW",
+        "text": "muy divertida la historia, realmente te entretiene con todo tipo de escenas 🤭 recomendado 100% muchas gracias 😊",
+        "created_at": 1797192812412
+      }
+    ],
+    "el_guardi_n_de_los_diez_mil_mundos": [
+      {
+        "id": "b74f07d0-024c-41f2-af9c-b900b5e43e03",
+        "user_name": "Lector BAEF",
+        "text": "Le dare su oportudidad",
+        "created_at": 1797182929488
+      },
+      {
+        "id": "f2b8428c-7ec4-4c16-ad25-e9ea23175a27",
+        "user_name": "Loki970",
+        "text": "Sabes cuando encuentras algo tan random q resulta super bueno? Bueno es esto",
+        "created_at": 1795765689777
+      }
+    ],
+    "sangre_maldita": [
+      {
+        "id": "130617af-3477-4e9a-8a1e-54d4c655c7bc",
+        "user_name": "Reyji Diaz",
+        "text": "En mi humilde opinión la recomiendo, está super.",
+        "created_at": 1797166103617
+      }
+    ],
     "player": [
       {
         "id": "8de368fa-e8b3-4564-b600-7884543f0777",
@@ -115,14 +153,6 @@
         "user_name": "admin",
         "text": "no sé si sea el dibujo, o la historia, pero no me llama la atención",
         "created_at": 1795818153842
-      }
-    ],
-    "el_guardi_n_de_los_diez_mil_mundos": [
-      {
-        "id": "f2b8428c-7ec4-4c16-ad25-e9ea23175a27",
-        "user_name": "Loki970",
-        "text": "Sabes cuando encuentras algo tan random q resulta super bueno? Bueno es esto",
-        "created_at": 1795765689777
       }
     ],
     "realmente_no_soy_el_vasallo_del_dios_demonio": [
