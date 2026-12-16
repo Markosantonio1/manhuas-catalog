@@ -1,8 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T00:00:28.694503+00:00",
-  "total_comments": 63,
+  "updated_at": "2026-12-16T17:11:55.319258+00:00",
+  "total_comments": 64,
   "series": {
+    "el_pintor_que_dibuja_mazmorras": [
+      {
+        "id": "85520c39-684f-4821-8dcf-9be6e0709a6f",
+        "user_name": "migue tiburozon",
+        "text": "estoy loco me da risa como lo tratan como unas criatura y el solo pensando en vivir bien jajajaja",
+        "created_at": 1797349394894
+      }
+    ],
     "el_genio_eligi_vivir_una_vida_ordinaria": [
       {
         "id": "3bfcac68-f5e5-4f2a-bf8a-d4e1b116d1c4",
