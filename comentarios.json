@@ -1,8 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T17:11:55.319258+00:00",
-  "total_comments": 64,
+  "updated_at": "2026-12-17T01:09:33.849868+00:00",
+  "total_comments": 66,
   "series": {
+    "manual_de_instrucciones_del_reencarnado": [
+      {
+        "id": "dd1732d3-409e-4182-aae1-01317c8192c6",
+        "user_name": "Jair",
+        "text": "manwha god y entretenido",
+        "created_at": 1797469206152
+      }
+    ],
+    "la_cazadora_y_su_presa_amorosa": [
+      {
+        "id": "51b7c823-82e0-4323-a7e3-495226b49e74",
+        "user_name": "Lector F62E",
+        "text": "un romance 💋💋 tan lindo",
+        "created_at": 1797460525048
+      }
+    ],
     "el_pintor_que_dibuja_mazmorras": [
       {
         "id": "85520c39-684f-4821-8dcf-9be6e0709a6f",
