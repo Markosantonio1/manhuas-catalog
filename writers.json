@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:43:13.067961+00:00",
+  "updated_at": "2026-12-17T02:48:20.412669+00:00",
   "series": [
     {
       "id": "1ed970c0-1315-4be7-ba36-796c515cd52d",
@@ -35,8 +35,43 @@
           "date": "2026-12-02T15:56:29+00:00"
         }
       ],
-      "updated_at": "2026-12-17T02:43:13.041419+00:00",
+      "updated_at": "2026-12-17T02:48:20.396146+00:00",
       "cover_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/1ed970c0-1315-4be7-ba36-796c515cd52d_cover.jpg"
+    },
+    {
+      "id": "81ab9c2f-9c9e-4207-ab57-ba9116d269d8",
+      "title": "Soberano del Filo Espiritual",
+      "author": "3625bcd1",
+      "genres": [
+        "ACCIÓN",
+        "AVENTURA",
+        "MAGIA",
+        "GENIO",
+        "LINAJE RARO",
+        "TRAMPA",
+        "JUSTICIA",
+        "TRANQUILO",
+        "ESPADAYMAGIA",
+        "GUERRERO"
+      ],
+      "synopsis": "En un mundo donde la espada y la magia exigen años de sacrificio y meditación para reunir una pizca de energía espiritual, Noah Ashford posee una herencia extraordinaria: su linaje le permite absorber energía espiritual pura con cada respiración, rechazando de forma natural cualquier rastro de corrupción o energía maligna. Amable, respetuoso y dueño de un talento trascendental tanto en el filo como en la magia, Noah guarda además un don letal: puede aprender las técnicas de otros con solo observarlas unas cuantas veces. A su lado camina Orin Ashwood, cuya franqueza, agilidad y calidez luminosa",
+      "version": 0,
+      "cover": {
+        "message_id": 15,
+        "date": "2026-12-17T02:43:20+00:00"
+      },
+      "chapters": [
+        {
+          "id": "81ab9c2f-9c9e-4207-ab57-ba9116d269d8_16",
+          "title": "El ritmo del aliento y la hoja",
+          "message_id": 16,
+          "version": 0,
+          "pdf_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/81ab9c2f-9c9e-4207-ab57-ba9116d269d8_16.pdf",
+          "date": "2026-12-17T02:43:20+00:00"
+        }
+      ],
+      "updated_at": "2026-12-17T02:48:15.056055+00:00",
+      "cover_url": "https://raw.githubusercontent.com/Markosantonio1/manhuas-catalog/main/writer_media/81ab9c2f-9c9e-4207-ab57-ba9116d269d8_cover.jpg"
     }
   ]
 }
