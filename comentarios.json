@@ -1,8 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:54:26.246865+00:00",
-  "total_comments": 67,
+  "updated_at": "2026-12-19T00:10:26.641839+00:00",
+  "total_comments": 69,
   "series": {
+    "clases_secretas": [
+      {
+        "id": "3f245ab0-4815-4219-a25a-f093dff09952",
+        "user_name": "Lector E152",
+        "text": "buena obra... por lo que ley la aurora aspira aún a más espero que le vaya bien y gracias por traerlo acá... pd. cuántas no le dedique :v",
+        "created_at": 1797622139569
+      }
+    ],
+    "writer_81ab9c2f-9c9e-4207-ab57-ba9116d269d8": [
+      {
+        "id": "ea9cf385-2ac2-43a1-a9b4-79f01e104fe9",
+        "user_name": "admin",
+        "text": "démosle una oportunidad",
+        "created_at": 1797564668317
+      }
+    ],
     "cr_nicas_de_la_facci_n_demon_aca": [
       {
         "id": "c4ff2e8c-0018-436e-b953-a77d0880169d",
