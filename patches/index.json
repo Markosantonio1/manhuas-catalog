@@ -4003,12 +4003,12 @@
       "size": 16497226
     },
     {
-      "id": 300500,
+      "id": 200500,
       "from_version": 500,
-      "to_version": 599,
-      "file": "delta_000500_000599.json",
-      "sha256": "f4b3e5eb00b16fc0c64e05ce05911a8a61e04dcaec22345e138a76dfdccaa1c0",
-      "size": 7146407
+      "to_version": 794,
+      "file": "bridge_000_000794.json",
+      "sha256": "e789a77d753a97a7b4f2d9369ce7fa072d01aa811706a7c95bced6abd61f2feb",
+      "size": 17232158
     },
     {
       "id": 200501,
